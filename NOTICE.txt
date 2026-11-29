@@ -1,0 +1,3 @@
+EG-OS Ares 10.0.0 — Kali Edition
+Authorized research / OSINT use only. See LICENSE.
+Operator is responsible for legal compliance.

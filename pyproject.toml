@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eg-ares"
+version = "10.0.1"
+description = "EG-OS Ares — Tor OSINT Research Kernel with local AI agent"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LicenseRef-Research-Use"
+authors = [{ name = "EG-OS / GhostGPT Core" }]
+dependencies = [
+  "requests[socks]>=2.31.0",
+  "beautifulsoup4>=4.12.0",
+  "lxml>=4.9.0",
+  "stem>=1.8.0",
+  "PySocks>=1.7.1",
+]
+
+[project.optional-dependencies]
+js = ["playwright>=1.40.0"]
+web = ["fastapi>=0.110.0", "uvicorn[standard]>=0.27.0", "python-multipart>=0.0.9", "scapy>=2.5.0"]
+test = ["pytest>=8.0.0"]
+all = ["playwright>=1.40.0", "fastapi>=0.110.0", "uvicorn[standard]>=0.27.0", "python-multipart>=0.0.9", "scapy>=2.5.0"]
+
+[project.scripts]
+ares = "ares_pkg.ares:main"
+ares-web = "ares_pkg.web.app:main"
+
+[tool.setuptools.packages.find]
+include = ["ares_pkg*"]

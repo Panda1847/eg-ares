@@ -1,0 +1,15 @@
+[
+  {
+    "name": "hospital-ransomware-2025",
+    "k": 5,
+    "required_terms": ["hospital", "ransomware", "2025"],
+    "relevant_urls": ["http://example.onion/incident-report"] ,
+    "results": [
+      {
+        "url": "http://example.onion/incident-report",
+        "matched_terms": ["hospital", "ransomware", "2025"],
+        "evidence": [{"quote": "The hospital disclosed a ransomware incident in 2025."}]
+      }
+    ]
+  }
+]
