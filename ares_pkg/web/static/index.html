@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>MacBlue · Ares Monitor</title>
+  <title>Ares · Field Intelligence Console</title>
   <link rel="stylesheet" href="/static/style.css" />
   <link rel="stylesheet" href="/static/capture.css" />
   <link rel="stylesheet" href="/static/research.css" />
@@ -13,7 +13,7 @@
 <body>
   <main class="shell">
     <header class="topbar">
-      <div class="brand"><div class="mark">⌁</div><div><strong>Mac<span>Blue</span></strong><small>ARES RESEARCH KERNEL · LIVE CONSOLE</small></div></div>
+      <div class="brand"><div class="mark">⌁</div><div><strong>A<span>res</span></strong><small>FIELD INTELLIGENCE KERNEL · LIVE CONSOLE</small></div></div>
       <div class="top-actions"><span id="healthPill" class="pill">CONNECTING</span><button id="newScan" class="button button-primary">+ NEW SCAN</button><button id="refreshJobs" class="icon-button" title="Refresh jobs">↻</button></div>
     </header>
     <div class="livebar"><span><i class="live-dot"></i><b id="streamState">LOCAL · READY</b></span><span>TOR / SOCKS 9050 <em>·</em> ARES WEB 10.0</span></div>
@@ -38,7 +38,7 @@
       <section class="panel results-panel"><div class="panel-head"><div><small>RANKED OUTPUT</small><h2>RESULTS</h2></div><div class="actions"><select id="sortSelect"><option value="info_score">SORT: SCORE</option><option value="title">SORT: TITLE</option><option value="depth">SORT: DEPTH</option></select><button id="exportJson" class="text-button">JSON</button><button id="exportCsv" class="text-button">CSV</button></div></div><div class="table-wrap"><table><thead><tr><th>SCORE</th><th>TITLE</th><th>URL</th><th>EMAILS</th><th>DOCS</th><th>DEPTH</th></tr></thead><tbody id="resultsBody"><tr><td colspan="6" class="empty">No results yet</td></tr></tbody></table></div></section>
     </div>
 
-    <footer><span>MACBLUE · AUTHORIZED RESEARCH ONLY</span><span>Firefox local console · <a href="/api/docs" target="_blank">API DOCS</a></span></footer>
+    <footer><span>ARES // AUTHORIZED RESEARCH ONLY</span><span>LOCAL FIELD CONSOLE · <a href="/api/docs" target="_blank">API DOCS</a></span></footer>
   </main>
 
   <dialog id="scanDialog"><form method="dialog" id="scanForm"><div class="dialog-head"><div><small>NEW EXECUTION</small><h2>Launch Ares crawl</h2></div><button value="cancel" class="icon-button">×</button></div><div class="form-grid"><label>Query (Ahmia)<input name="query" placeholder="privacy tools" /></label><label>Seeds (one URL per line)<textarea name="seeds" rows="3" placeholder="http://example.onion"></textarea></label><label>Max pages<input name="max_pages" type="number" value="80" min="1" /></label><label>Workers<input name="workers" type="number" value="4" min="1" max="12" /></label><label>Delay seconds<input name="delay" type="number" value="1.6" step="0.1" min="0.5" /></label><label>Max depth<input name="max_depth" type="number" value="4" min="0" /></label><label class="wide">Keywords<input name="keywords" placeholder="forum market leak" /></label><label class="wide">Goals<input name="goals" placeholder="map high-value sources" /></label></div><div class="checks"><label><input type="checkbox" name="ai" /> AI agent</label><label><input type="checkbox" name="js" /> Playwright JS</label><label><input type="checkbox" name="images" /> Images</label><label><input type="checkbox" name="sqlite" checked /> SQLite</label><label><input type="checkbox" name="csv" checked /> CSV</label><label><input type="checkbox" name="skip_tor_check" /> Skip Tor check</label><label><input type="checkbox" name="ahmia_clearnet" /> Ahmia clearnet</label></div><p id="formError" class="error" hidden></p><div class="dialog-actions"><button value="cancel" class="button">CANCEL</button><button id="startScan" value="default" class="button button-primary">START CRAWL</button></div></form></dialog>
